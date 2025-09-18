@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clube de Desbravadores</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ffffe0; /* amarelo claro */
+      color: #333;
+    }
+    header {
+      background-color: #006400; /* verde escuro */
+      color: yellow;
+      padding: 20px;
+      text-align: center;
+    }
+    h1, h2 {
+      margin: 10px 0;
+      color: #006400;
+    }
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .galeria img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+    footer {
+      background-color: #006400;
+      color: yellow;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    .historia {
+      padding: 20px;
+      line-height: 1.6;
+      background: #fff;
+      margin: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+    audio {
+      margin: 20px;
+      width: 90%;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Clube de Desbravadores</h1>
+    <p>Unidos em fé, amizade e aventura</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Música - Vocal Livre</h2>
+      <audio controls>
+        <source src="https://archive.org/download/vocal-livre-um-novo-dia/Vocal%20Livre%20-%20Um%20Novo%20Dia.mp3" type="audio/mpeg">
+        Seu navegador não suporta o elemento de áudio.
+      </audio>
+    </section>
+
+    <section class="historia">
+      <h2>História dos Desbravadores no Brasil</h2>
+      <p>O Clube de Desbravadores teve início nos Estados Unidos na década de 1950 e logo chegou ao Brasil. Em 1959, foi organizado o primeiro clube oficial de Desbravadores no território brasileiro, na cidade de Ribeirão Preto, São Paulo. Desde então, o movimento cresceu e se espalhou por todo o país, envolvendo milhares de adolescentes em atividades de fé, disciplina, cidadania e aventuras ao ar livre.</p>
+      <p>Hoje, o Brasil conta com centenas de milhares de desbravadores, divididos em clubes espalhados em todos os estados, participando de acampamentos, camporis e projetos comunitários. O movimento é reconhecido por sua contribuição na formação de jovens cidadãos comprometidos com valores cristãos.</p>
+      <div class="galeria">
+        <img src="https://www.adventistas.org/pt/desbravadores/files/2017/07/Desbravadores-Brasil.jpg" alt="Desbravadores do Brasil">
+        <img src="https://www.adventistas.org/pt/desbravadores/files/2019/01/desbravadores_historia.jpg" alt="História dos Desbravadores">
+        <img src="https://i.ytimg.com/vi/KrcJrRNG8HE/maxresdefault.jpg" alt="Desbravadores em atividade">
+      </div>
+    </section>
+
+    <section class="historia">
+      <h2>História dos Aventureiros</h2>
+      <p>O Clube de Aventureiros surgiu em 1972, nos Estados Unidos, com o objetivo de oferecer atividades direcionadas a crianças de 6 a 9 anos. No Brasil, o primeiro clube oficial foi organizado em 1991, em Curitiba (PR). O projeto cresceu rapidamente e hoje está presente em todos os estados do país, com milhares de crianças participando ativamente.</p>
+      <p>O programa dos Aventureiros ajuda as crianças a desenvolverem seus talentos, criatividade e amor a Deus, à família e à natureza. É um espaço de aprendizado, amizade e crescimento espiritual.</p>
+      <div class="galeria">
+        <img src="https://www.adventistas.org/pt/aventureiros/files/2019/05/aventureiros_brasil.jpg" alt="Aventureiros no Brasil">
+        <img src="https://i.ytimg.com/vi/3A6PTH-m22M/maxresdefault.jpg" alt="Crianças aventureiras">
+        <img src="https://www.adventistas.org/pt/aventureiros/files/2019/05/aventureiros_atividade.jpg" alt="Atividades dos Aventureiros">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Clube de Desbravadores e Aventureiros - Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
